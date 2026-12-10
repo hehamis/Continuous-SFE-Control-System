@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.9">
-  <POU Name="abs_a" Id="{dde1d8f0-9800-4053-b040-44a116a490ae}" SpecialFunc="None">
+  <POU Name="abs_a" Id="{7f85f3ae-2698-4b4a-8816-7dceabbc70ef}" SpecialFunc="None">
     <Declaration><![CDATA[FUNCTION_BLOCK abs_a
 VAR_INPUT
 	x: ARRAY[0..243] OF LREAL;

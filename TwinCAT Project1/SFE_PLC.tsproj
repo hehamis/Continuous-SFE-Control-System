@@ -124,12 +124,12 @@
 				<ProjectVariant PvUseDisable="true" PvUseDefine="true">
 					<Variant>
 						<Name>Complete</Name>
+						<Name>Tests</Name>
 						<Disable>0</Disable>
 						<Defines/>
 					</Variant>
 					<Variant>
 						<Name>Simulation</Name>
-						<Name>Tests</Name>
 						<Disable>0</Disable>
 						<Defines></Defines>
 					</Variant>

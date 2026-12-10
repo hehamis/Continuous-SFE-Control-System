@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.9">
-  <POU Name="mpcblock_refmd" Id="{16714ffa-e731-4485-851a-ebaf5bcfa14e}" SpecialFunc="None">
+  <POU Name="mpcblock_refmd" Id="{7bd440bf-89a1-45eb-9de5-4e8fafd7fdbd}" SpecialFunc="None">
     <Declaration><![CDATA[FUNCTION_BLOCK mpcblock_refmd
 VAR_INPUT
 	ref: LREAL;

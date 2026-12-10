@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.9">
-  <POU Name="maximum2" Id="{ef7fbf74-8e70-4b36-b221-9f89e46cc15e}" SpecialFunc="None">
+  <POU Name="maximum2" Id="{2e18455b-3a42-470f-bfb3-e3bb53bae5c8}" SpecialFunc="None">
     <Declaration><![CDATA[FUNCTION_BLOCK maximum2
 VAR_INPUT
 	x: ARRAY[0..243] OF LREAL;
